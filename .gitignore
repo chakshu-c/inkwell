@@ -1,0 +1,4 @@
+.build/
+.swiftpm/
+Inkwell.app/
+.DS_Store
